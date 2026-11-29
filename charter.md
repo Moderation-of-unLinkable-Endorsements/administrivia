@@ -102,7 +102,7 @@ The MOLE WG will produce documents on:
 * Deployment guidance that describes constraints needed
   to preserve privacy and openness goals
   and limit misuse of the system,
-  including what behavior a governance function should constrain, if necessary
+  including what behavior a governance function should constrain
 
 * A protocol suite (one or more protocols) for the architecture
   that uses classical cryptographic techniques while being PQ-private

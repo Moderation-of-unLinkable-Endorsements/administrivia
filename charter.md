@@ -60,10 +60,9 @@ Where possible, work from other groups, such as Privacy Pass,
 will be adapted to fit the MOLE architecture,
 rather than creating entirely new protocols.
 
-The first products of the MOLE WG do not need to be safe from forgery
-in the presence of a cryptographically-relevant quantum computer (CRQC).
-All versions must maintain privacy and unlinkability
-that resists a CRQC.
+All versions of the MOLE protocol suite must provide
+privacy, unlinkability, and unforgeability
+in the presence of a cryptographically relevant quantum computer.
 
 The MOLE WG will not constrain
 how sites decide to create endorsements
@@ -100,11 +99,9 @@ The MOLE WG will seek to deliver, to the IESG, documents on:
 * MOLE system architecture, its components, and interactions between participants
 
 * A protocol suite (one or more protocols) for the MOLE architecture
-  that uses classical cryptographic techniques while being PQ-private
+  that is both PQ-private and PQ-unforgeable
 
 * A mapping of MOLE protocols to HTTP
-
-* (Later) Protocol variants that are both PQ-private and PQ-unforgeable
 
 * (Later) Protocols that provide feedback to key participants
   about operation of the protocol without compromising privacy goals
